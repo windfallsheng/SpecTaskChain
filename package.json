@@ -1,6 +1,6 @@
 {
   "name": "spec-taskchain",
-  "version": "0.2.40",
+  "version": "0.2.41",
   "description": "Spec-driven AI task queue CLI — batch-create tasks, run them unattended via relay until done; resumable, with three-gate acceptance. 规格驱动的 AI 任务队列，批量任务无人值守接力完成。",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",

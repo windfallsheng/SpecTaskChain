@@ -1,5 +1,13 @@
 # CHANGELOG
 
+**v0.2.41：npm 元数据 AI 检索优化（description 场景化 + keywords 扩容至 15）**：
+
+- **npm description 场景化**：从内部设计哲学（Chain = 接力不是依赖）改为功能 + 场景中英双语（规格驱动的 AI 任务队列，批量任务无人值守接力，三闸验收、断点续跑），AI 检索时一眼可判「这是什么、给谁用」
+- **keywords 6 → 15**：补上用户提问语汇（coding-agent / agent-workflow / batch-processing / workflow-automation / unattended-execution / task-management / llm 等），提升语义检索命中
+- **README 开头摘要四件套**：解决什么问题 / 一句话装 / 典型场景 / 规格驱动——AI 抓取 README 的摘要窗口即读即懂
+- 测试 484 全绿（纯文档与元数据改动，代码零变更）
+
+
 **v0.2.40：pipeline 定位归位（宿主 AI 编排入口）+ 产出归巢体检清零**：
 
 - **pipeline 定位归位**：pipeline 本就不是终端用户手动敲的命令（CLI 只出剧本 + 采集素材，编排归宿主 AI），说明书里不再推给用户——help 命令总览与 guide 速查表标注「宿主 AI 编排入口，对话说需求即走，无需手动敲」，help pipeline 详情页加定位说明，素材入口与 FAQ 改口「split 入口，或对 AI 说需求走全流程」；ask 口语入口「跑流水线」照常路由（用户对 AI 说、AI 内部调，本命用法不动）
